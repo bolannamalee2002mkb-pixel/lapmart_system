@@ -1,0 +1,460 @@
+[10-Nov-2025 17:43:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:49 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 17:43:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:17
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 17
+[10-Nov-2025 18:45:22 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 18:45:22 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 18:45:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 18:45:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 18:45:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 18:46:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 19:19:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on bool in C:\xampp\htdocs\lapmart_system\admin\dashboard.php:18
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\dashboard.php on line 18
+[10-Nov-2025 19:34:48 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:96
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(96): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', '-ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762799688...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 96
+[10-Nov-2025 19:45:46 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:177
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(177): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762800346...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 177
+[10-Nov-2025 19:56:23 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:177
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(177): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', NULL, 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 177
+[10-Nov-2025 19:56:35 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:177
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(177): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762800995...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 177
+[10-Nov-2025 19:58:43 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:179
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(179): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762801123...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 179
+[10-Nov-2025 19:58:48 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:179
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(179): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', NULL, 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 179
+[10-Nov-2025 19:58:56 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:179
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(179): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762801136...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 179
+[10-Nov-2025 20:01:29 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:179
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(179): mysqli_stmt->bind_param('sssssissdssissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762801289...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 179
+[10-Nov-2025 20:20:48 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\admin\item_form.php:176
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\admin\item_form.php(176): mysqli_stmt->bind_param('ssssissdssiissi', 'Dell XPS 15 952...', 'ell-15-9520', 'Dell', 'XPS 15 9520', 'Intel Core i7-1...', 16, 'SSD', 512, 'NVIDIA RTX 3050', 15.6, 'Windows 11 Pro', 425000, 15, 'active', 'item_1762802448...', 'High-performanc...', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\admin\item_form.php on line 176
+[11-Nov-2025 10:14:27 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:134
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(134): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Software Develo...', '200k-400k', 'Dell', 'Intel Core i5', 8, 'SSD', 500, 'NVIDIA RTX 3050', 13.3, 'Windows 11', 2, 220000, 'Work/Office', 'Less than 2 hou...', 'Battery life', 'Home/Office (st...', 'Web browsers|Of...', 'Beginner', 'Budget (50k-70k...', 'High', 'Neutral', 'Moderate', 'Definitely yes', 'Probably yes', 0, 0, '{"confidence":{...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[11-Nov-2025 18:23:12 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:12 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:20 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:20 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:21 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:21 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:22 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:23:22 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:53 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:53 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:55 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:55 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:55 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:35:55 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 101
+[11-Nov-2025 18:41:03 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:41:03 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:44:19 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:44:19 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:44:21 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:44:21 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\assessment.php on line 93
+[11-Nov-2025 18:44:22 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:22 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:24 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:25 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:25 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:26 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:26 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:39 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:39 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(_nav.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 18:44:40 Europe/Berlin] PHP Warning:  include(): Failed opening '_nav.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\lapmart_system\customer\dashboard.php on line 97
+[11-Nov-2025 19:28:43 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:139
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(139): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Software Develo...', '50k-100k', 'Lenovo', 'Intel Core i3', 4, 'SSD', 256, 'NVIDIA GTX 1650', 14, 'Windows 11', 1, 220000, 'Work/Office', 'Less than 2 hou...', 'Battery life', 'Home/Office (st...', 'Web browsers|De...', 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Moderate', 'Maybe', 'Maybe', 3.74, 3.92, '{"confidence":{...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 139
+[11-Nov-2025 19:31:36 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:150
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(150): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Software Develo...', '100k-200k', 'ASUS', 'Intel Core i5', 8, 'SSD', 512, 'NVIDIA RTX 3050', 13.3, 'Windows 10', 1, 220000, 'Work/Office', 'Less than 2 hou...', 'Portability', 'Portable/On-the...', 'Design applicat...', 'Intermediate', 'Mid-range (70k-...', 'High', 'Not Important', 'Moderate', 'Maybe', 'Maybe', 3.9, 3.99)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 150
+[11-Nov-2025 19:32:41 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:150
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(150): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Software Develo...', '100k-200k', 'ASUS', 'Intel Core i5', 8, 'SSD', 512, 'NVIDIA RTX 3050', 13.3, 'Windows 10', 1, 220000, 'Work/Office', 'Less than 2 hou...', 'Portability', 'Portable/On-the...', 'Design applicat...', 'Intermediate', 'Mid-range (70k-...', 'High', 'Not Important', 'Moderate', 'Maybe', 'Maybe', 3.9, 3.99)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 150
+[11-Nov-2025 19:34:36 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:147
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(147): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Software Develo...', '100k-200k', 'ASUS', 'Intel Core i5', 8, 'SSD', 512, 'NVIDIA RTX 3050', 13.3, 'Windows 10', 1, 220000, 'Work/Office', 'Less than 2 hou...', 'Portability', 'Portable/On-the...', 'Design applicat...', 'Intermediate', 'Mid-range (70k-...', 'High', 'Not Important', 'Moderate', 'Maybe', 'Maybe', 3.9, 3.99)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 147
+[11-Nov-2025 19:35:15 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:147
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(147): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Student', '50k-100k', 'Acer', 'Intel Core i3', 8, 'SSHD', 1000, 'NVIDIA GTX 1650', 13.3, 'Windows 10', 1, 220000, 'Gaming', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', 'Programming IDE...', 'Intermediate', 'Budget (50k-70k...', 'Moderate', 'Not Important', 'Moderate', 'Maybe', 'Maybe', 3.73, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 147
+[12-Nov-2025 11:10:13 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:126
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 126
+[12-Nov-2025 11:11:10 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:126
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 126
+[12-Nov-2025 11:20:53 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:135
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(135): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Software Develo...', '50k-100k', 'HP', 'Intel Core i5', 4, 'HDD', 500, 'Integrated Grap...', 13.3, 'Windows 10', 1, 320000, 'Work/Office', '2-4 hours', 'Performance', 'Portable/On-the...', Array, 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Moderate', 3.66, 3.68, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 135
+[12-Nov-2025 11:21:32 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:135
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(135): mysqli_stmt->bind_param('isssssissssdiss...', 3, '26-35', 'Student', '100k-200k', 'HP', 'Intel Core i5', 4, 'SSD', 500, 'NVIDIA GTX 1650', 13.3, 'Windows 10', 2, 320000, 'Work/Office', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', Array, 'Beginner', 'Mid-range (70k-...', 'Moderate', 'Neutral', 'Not Important', 3.83, 3.8, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 135
+[12-Nov-2025 11:30:39 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:83
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(83): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Student', '50k-100k', 'Dell', 'Intel Core i5', 4, 'SSD', 500, 'Integrated Grap...', 13.3, 'Windows 11', 1, 220000, 'Gaming', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', Array, 'Beginner', 'Budget (50k-70k...', 'Basic', 'Not Important', 'Not Important', 3.77, 3.74, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 83
+[12-Nov-2025 11:32:52 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:92
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(92): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Student', '50k-100k', 'Dell', 'Intel Core i5', 4, 'SSD', 500, 'Integrated Grap...', 13.3, 'Windows 11', 1, 220000, 'Gaming', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', Array, 'Beginner', 'Budget (50k-70k...', 'Basic', 'Not Important', 'Not Important', 3.77, 3.74, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 92
+[12-Nov-2025 11:34:17 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:92
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(92): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Software Develo...', '100k-200k', 'Dell', 'Intel Core i5', 8, 'HDD', 500, 'NVIDIA GTX 1650', 14, 'Windows 11', 3, 220000, 'Work/Office', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', Array, 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.68, 3.68, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 92
+[12-Nov-2025 11:41:27 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:92
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(92): mysqli_stmt->bind_param('isssssissssdiss...', 3, '18-25', 'Software Develo...', '100k-200k', 'Dell', 'Intel Core i5', 8, 'HDD', 500, 'NVIDIA GTX 1650', 14, 'Windows 11', 3, 220000, 'Work/Office', 'Less than 2 hou...', 'Battery life', 'Portable/On-the...', Array, 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.68, 3.68, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 92
+[12-Nov-2025 11:57:48 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:165
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(165): mysqli_stmt->bind_param('isssssissssdiss...', 3, '26-35', 'Software Develo...', '50k-100k', 'ASUS', 'Intel Core i5', 8, 'SSD', 500, 'NVIDIA GTX 1650', 14, 'Windows 10', 1, 320000, 'Professional/Cr...', 'Less than 2 hou...', 'Performance', 'Home/Office (st...', 'Creative softwa...', 'Beginner', 'Premium (150k-3...', 'Moderate', 'Not Important', 'Not Important', 3.67, 3.67, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 165
+[12-Nov-2025 12:24:21 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:148
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(148): mysqli_stmt->bind_param('isssssissssdiss...', 3, '36-45', 'Business Profes...', '50k-100k', 'ASUS', 'Intel Core i5', 4, 'HDD', 512, 'NVIDIA GTX 1650', 14, 'Windows 10', 1, 320000, 'Professional/Cr...', '2-4 hours', 'Battery life', 'Home/Office (st...', 'Office applicat...', 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.68, 3.7, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 148
+[12-Nov-2025 12:27:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:148
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(148): mysqli_stmt->bind_param('isssssissssdiss...', 3, '36-45', 'Business Profes...', '50k-100k', 'ASUS', 'Intel Core i5', 4, 'HDD', 512, 'NVIDIA GTX 1650', 14, 'Windows 10', 1, 320000, 'Professional/Cr...', '2-4 hours', 'Battery life', 'Home/Office (st...', 'Office applicat...', 'Beginner', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.68, 3.7, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 148
+[12-Nov-2025 12:32:33 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:103
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(103): mysqli_stmt->bind_param('isssssissssdiss...', 3, '26-35', 'Student', '50k-100k', 'HP', 'Intel Core i5', 8, 'HDD', 500, 'NVIDIA GTX 1650', 14, 'macOS', 1, 320000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Beginner', 'Budget (50k-70k...', 'Basic', 'Not Important', 'Moderate', 3.84, 3.83, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 103
+[12-Nov-2025 12:39:21 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:172
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(172): mysqli_stmt->bind_param('isssssissssdiss...', 3, '26-35', 'Student', '50k-100k', 'HP', 'Intel Core i5', 8, 'HDD', 500, 'NVIDIA GTX 1650', 14, 'macOS', 1, 320000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Beginner', 'Budget (50k-70k...', 'Basic', 'Not Important', 'Moderate', 3.84, 3.83, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 172
+[12-Nov-2025 12:39:57 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:172
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(172): mysqli_stmt->bind_param('isssssissssdiss...', 3, '46-55', 'Software Develo...', '100k-200k', 'HP', 'Intel Core i5', 4, 'SSD', 500, 'NVIDIA GTX 1650', 15.6, 'Windows 11', 1, 220000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Intermediate', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.76, 3.77, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 172
+[12-Nov-2025 12:40:05 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:172
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(172): mysqli_stmt->bind_param('isssssissssdiss...', 3, '46-55', 'Software Develo...', '100k-200k', 'HP', 'Intel Core i5', 4, 'SSD', 500, 'NVIDIA GTX 1650', 15.6, 'Windows 11', 1, 220000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Intermediate', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.76, 3.77, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 172
+[12-Nov-2025 12:40:11 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:172
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(172): mysqli_stmt->bind_param('isssssissssdiss...', 3, '46-55', 'Software Develo...', '100k-200k', 'HP', 'Intel Core i5', 4, 'SSD', 500, 'NVIDIA GTX 1650', 15.6, 'Windows 11', 1, 220000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Intermediate', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.76, 3.77, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 172
+[12-Nov-2025 12:40:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:172
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(172): mysqli_stmt->bind_param('isssssissssdiss...', 3, '46-55', 'Software Develo...', '100k-200k', 'HP', 'Intel Core i5', 4, 'SSD', 500, 'NVIDIA GTX 1650', 15.6, 'Windows 11', 1, 220000, 'Work/Office', '2-4 hours', 'Battery life', 'Portable/On-the...', 'Creative softwa...', 'Intermediate', 'Budget (50k-70k...', 'Basic', 'Neutral', 'Not Important', 3.76, 3.77, '{"laptop_info":...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 172
+[12-Nov-2025 13:34:53 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:34:53 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:134
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:35:47 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:35:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:134
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:36:10 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:36:10 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on null in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:134
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 134
+[12-Nov-2025 13:37:21 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:37:21 Europe/Berlin] ML predictions: satisfaction=3.71, recommendation=3.69
+[12-Nov-2025 13:37:21 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:158
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(158): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 8, 'SSD', 512, 'Intel Integrate...', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good graphics', 'Home/Office (st...', 'Microsoft Offic...', 'Beginner', 'Premium (150k-3...', 'Moderate', 'Not Important', 'Moderate', 3.71, 3.69)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 158
+[12-Nov-2025 13:37:30 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:37:30 Europe/Berlin] ML predictions: satisfaction=3.71, recommendation=3.69
+[12-Nov-2025 13:37:30 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:158
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(158): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 8, 'SSD', 512, 'Intel Integrate...', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good graphics', 'Home/Office (st...', 'Microsoft Offic...', 'Beginner', 'Premium (150k-3...', 'Moderate', 'Not Important', 'Moderate', 3.71, 3.69)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 158
+[12-Nov-2025 13:37:34 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:37:34 Europe/Berlin] ML predictions: satisfaction=3.71, recommendation=3.69
+[12-Nov-2025 13:37:34 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:158
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(158): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 8, 'SSD', 512, 'Intel Integrate...', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good graphics', 'Home/Office (st...', 'Microsoft Offic...', 'Beginner', 'Premium (150k-3...', 'Moderate', 'Not Important', 'Moderate', 3.71, 3.69)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 158
+[12-Nov-2025 13:38:08 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:38:08 Europe/Berlin] ML predictions: satisfaction=3.59, recommendation=3.6
+[12-Nov-2025 13:38:08 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:158
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(158): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '36-45', 'Software Develo...', 'Under 50k', 'HP', 'AMD Ryzen 7', 4, 'HDD', 256, 'Apple Integrate...', 14, 'Windows 11', 1, 320000, 'General Use', '5-8 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Beginner', 'Budget (40k-70k...', 'Moderate', 'Not Important', 'Not Important', 3.59, 3.6)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 158
+[12-Nov-2025 13:43:33 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:43:33 Europe/Berlin] ML predictions: satisfaction=3.59, recommendation=3.6
+[12-Nov-2025 13:43:33 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:159
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(159): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '36-45', 'Software Develo...', 'Under 50k', 'HP', 'AMD Ryzen 7', 4, 'HDD', 256, 'Apple Integrate...', 14, 'Windows 11', 1, 320000, 'General Use', '5-8 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Beginner', 'Budget (40k-70k...', 'Moderate', 'Not Important', 'Not Important', 3.59, 3.6)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 159
+[12-Nov-2025 13:47:08 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:08 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:08 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:09 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:09 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:10 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:10 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:10 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:10 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:10 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:11 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:11 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:11 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:11 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:11 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:11 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:12 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:12 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:15 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:16 Europe/Berlin] ML predictions: satisfaction=3.77, recommendation=3.75
+[12-Nov-2025 13:47:16 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '26-35', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'HDD', 512, 'AMD Radeon', 15.6, 'Windows 11', 2, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Not Important', 'Moderate', 3.77, 3.75)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:47:50 Europe/Berlin] Calling Flask API...
+[12-Nov-2025 13:47:51 Europe/Berlin] ML predictions: satisfaction=4.09, recommendation=4.13
+[12-Nov-2025 13:47:51 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:162
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(162): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '36-45', 'Student', 'Under 50k', 'Apple', 'AMD Ryzen 7', 8, 'SSD', 500, 'NVIDIA RTX 3070', 14, 'Windows 11', 1, 320000, 'Professional/Cr...', '1-3 hours', 'Good graphics', 'Multiple locati...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'Moderate', 'Not Important', 'Moderate', 4.09, 4.13)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 162
+[12-Nov-2025 13:49:46 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:146
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(146): mysqli_stmt->bind_param('isssssissssdiis...', 3, '18-25', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 4, 'SSD', 512, 'Apple Integrate...', 14, 'Windows 10', 1, 320000, 'Office Work', '3-5 hours', 'Good display', 'Home/Office (st...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'High', 'Not Important', 'Moderate')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 146
+[12-Nov-2025 14:26:02 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:174
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(174): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 4, 'SSD', 512, 'Apple Integrate...', 14, 'Windows 10', 1, 320000, 'Office Work', '3-5 hours', 'Good display', 'Home/Office (st...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'High', 'Not Important', 'Moderate', 3.73, 3.74)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 174
+[12-Nov-2025 14:26:03 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:174
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(174): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '18-25', 'Student', 'Under 50k', 'Acer', 'AMD Ryzen 5', 4, 'SSD', 512, 'Apple Integrate...', 14, 'Windows 10', 1, 320000, 'Office Work', '3-5 hours', 'Good display', 'Home/Office (st...', 'Microsoft Offic...', 'Intermediate', 'Budget (40k-70k...', 'High', 'Not Important', 'Moderate', 3.73, 3.74)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 174
+[12-Nov-2025 14:26:50 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:174
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(174): mysqli_stmt->bind_param('isssssissdsiiss...', 3, '36-45', 'Software Develo...', '50k-100k', 'Acer', 'AMD Ryzen 5', 16, 'SSD', 512, 'AMD Radeon', 15.6, 'Windows 11', 1, 220000, 'General Use', '3-5 hours', 'Good display', 'Home/Office (st...', 'Adobe Creative ...', 'Beginner', 'Budget (40k-70k...', 'Moderate', 'Neutral', 'Not Important', 3.5, 3.55)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 174
+[12-Nov-2025 14:34:11 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:176
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(176): mysqli_stmt->bind_param('isssssisisdiiis...', 3, '36-45', 'Software Develo...', '50k-100k', 'Acer', 'AMD Ryzen 5', 16, 'SSD', 512, 'AMD Radeon', 15.6, 'Windows 11', 1, 220000, 'General Use', '3-5 hours', 'Good display', 'Home/Office (st...', 'Adobe Creative ...', 'Beginner', 'Budget (40k-70k...', 'Moderate', 'Neutral', 'Not Important', 3.5, 3.55)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 176
+[12-Nov-2025 16:40:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\customer\profile.php:48
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 48
+[12-Nov-2025 16:42:25 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:42:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:42:33 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:42:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:42:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:43:39 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:43:48 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(15): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:43:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\lapmart_system\includes\Auth.php:108
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\profile.php(14): Auth->getUserById(3)
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\includes\Auth.php on line 108
+[12-Nov-2025 16:48:02 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 52
+[12-Nov-2025 16:48:49 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 105
+[12-Nov-2025 16:49:25 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 52
+[12-Nov-2025 16:49:25 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 105
+[12-Nov-2025 16:49:35 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 52
+[12-Nov-2025 16:49:35 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 105
+[12-Nov-2025 16:49:48 Europe/Berlin] PHP Notice:  Only variables should be passed by reference in C:\xampp\htdocs\lapmart_system\customer\profile.php on line 52
+[15-Nov-2025 22:08:51 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\lapmart_system\includes\Database.php on line 16
+[15-Nov-2025 22:08:51 Europe/Berlin] Database connection failed: No connection could be made because the target machine actively refused it
+[15-Nov-2025 22:08:59 Europe/Berlin] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\lapmart_system\includes\Database.php on line 16
+[15-Nov-2025 22:08:59 Europe/Berlin] Database connection failed: No connection could be made because the target machine actively refused it
+[15-Nov-2025 22:11:06 Europe/Berlin] Chat API Error: Ollama API error: Operation timed out after 60007 milliseconds with 0 bytes received
+[15-Nov-2025 22:12:50 Europe/Berlin] Chat API Error: Ollama API error: Operation timed out after 60007 milliseconds with 0 bytes received
+[17-Nov-2025 13:57:18 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:191
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(191): mysqli_stmt->bind_param('isssssisdsissss...', 3, '36-45', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'SSD', 500, 'NVIDIA GTX 1650', 14, 'Windows 11', 1, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Communication t...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Neutral', 'Moderate', 3.85, 3.83, '{"success":true...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 191
+[17-Nov-2025 13:57:41 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:191
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(191): mysqli_stmt->bind_param('isssssisdsissss...', 3, '36-45', 'Student', 'Under 50k', 'ASUS', 'AMD Ryzen 5', 8, 'SSD', 500, 'NVIDIA GTX 1650', 14, 'Windows 11', 1, 320000, 'General Use', '1-3 hours', 'Good display', 'Multiple locati...', 'Communication t...', 'Intermediate', 'Budget (40k-70k...', 'Basic', 'Neutral', 'Moderate', 3.85, 3.83, '{"success":true...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 191
+[17-Nov-2025 13:58:42 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php:191
+Stack trace:
+#0 C:\xampp\htdocs\lapmart_system\customer\api_assessment.php(191): mysqli_stmt->bind_param('isssssisdsissss...', 3, '36-45', 'Software Develo...', '50k-100k', 'Dell', 'Apple M1', 8, 'SSD', 256, 'NVIDIA GTX 1650', 15.6, 'Windows 11', 3, 320000, 'General Use', '1-3 hours', 'Good display', 'Outdoor/Field w...', 'Adobe Creative ...', 'Intermediate', 'Premium (150k-3...', 'Basic', 'Neutral', 'Moderate', 3.76, 3.76, '{"success":true...')
+#1 {main}
+  thrown in C:\xampp\htdocs\lapmart_system\customer\api_assessment.php on line 191
+[18-Nov-2025 20:48:57 Europe/Berlin] Flask API failed, using database fallback
